@@ -1,13 +1,13 @@
 <!doctype html>
+<!-- The public homepage explains our services and shows two client projects. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Occam AI | Custom AI systems for small and mid-sized businesses</title>
-<meta name="description" content="Occam AI builds and runs custom AI systems that take repetitive work off small and mid-sized businesses: automations, integrations, and custom platforms. Based in New York.">
-<meta property="og:title" content="Occam AI | Building powerful systems that are beautifully simple">
-<meta property="og:description" content="Custom AI systems that take repetitive work off small and mid-sized businesses: automations, integrations, and custom platforms.">
+<title>Occam AI | Custom software for service businesses</title>
+<meta name="description" content="Occam AI builds and runs custom software for service businesses. See how it handles home care referrals and follows up with property buyers.">
+<meta property="og:title" content="Occam AI | Custom software for service businesses">
+<meta property="og:description" content="Occam AI builds and runs custom software for service businesses. See how it handles home care referrals and follows up with property buyers.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://occam-ai.com/">
 <meta property="og:site_name" content="Occam AI">
@@ -18,284 +18,209 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://occam-ai.com/brand/occam-og.png">
 <link rel="canonical" href="https://occam-ai.com/">
-<meta name="theme-color" content="#fbfcfe" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0c0f15" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b101b" media="(prefers-color-scheme: dark)">
 <link rel="apple-touch-icon" href="/brand/occam-mark-dark-1024.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Occam AI","legalName":"Occam AI LLC","url":"https://occam-ai.com/","logo":"https://occam-ai.com/brand/occam-mark-dark-1024.png","email":"joseph@occam-ai.com","address":{"@type":"PostalAddress","addressRegion":"NY","addressCountry":"US"}}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Cpath d=%27M80 15 A47 47 0 0 0 15 80%27 fill=%27none%27 stroke=%27%23262626%27 stroke-width=%278%27 stroke-linecap=%27round%27/%3E%3Cline x1=%2788%27 y1=%2712%27 x2=%2712%27 y2=%2788%27 stroke=%27%230a5cff%27 stroke-width=%2710%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Hanken+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&amp;display=swap">
+<link rel="stylesheet" href="/home.css">
+<script src="/site.js" defer></script>
+<script src="/home.js" defer></script>
+<script src="/mark.js" defer></script>
 </head>
-<body>
-<a class="skip" href="#top">Skip to content</a>
+<body id="top">
+<a class="skip" href="#intro">Skip to content</a>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+</svg>
 
 <header class="nav">
   <div class="wrap">
-    <a class="wordmark" href="#top" aria-label="Occam AI home"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M80 15 A47 47 0 0 0 15 80" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><line x1="88" y1="12" x2="12" y2="88" stroke="var(--accent)" stroke-width="9" stroke-linecap="round"/></svg><b>Occam</b> <span>AI</span></a>
-    <nav aria-label="Main">
-      <a href="#services">Services</a>
-      <a href="#work">Work</a>
+    <a class="wordmark" href="#top" aria-label="Occam AI home"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M80 15 A47 47 0 0 0 15 80" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><line x1="88" y1="12" x2="12" y2="88" stroke="var(--accent)" stroke-width="9" stroke-linecap="round"/></svg> Occam AI</a>
+    <button class="menu" aria-controls="links" aria-expanded="false" aria-label="Menu" hidden><span></span><span></span></button>
+    <nav id="links" aria-label="Main">
+      <a href="#services">What we build</a>
+      <a href="#work">Our work</a>
       <a href="#process">How we work</a>
-      <a href="#about">About</a>
-      <a class="nav-cta" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1BsZFPQtZ1KyxTqXxMqfq23Ot45t5nYzURJD05WegzdyhnSSpEqZoWFcHmvjwesI8s2moPnXZu" target="_blank" rel="noopener">Book a call</a>
+      <a href="#about">About us</a>
     </nav>
+    <a class="button small" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1BsZFPQtZ1KyxTqXxMqfq23Ot45t5nYzURJD05WegzdyhnSSpEqZoWFcHmvjwesI8s2moPnXZu" target="_blank" rel="noopener">Book a call <svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a>
   </div>
 </header>
 
-<main id="top">
-  <section class="hero" id="hero">
-    <canvas id="grid" aria-hidden="true"></canvas>
-    <div class="wrap">
-      <div class="hero-inner">
-        <p class="eyebrow blue">Custom AI systems &middot; Built in New York</p>
-        <h1>Building powerful systems that are <em>beautifully simple.</em></h1>
-        <p class="lede">We build custom software that takes the repetitive work off your team: watching portals, reading documents, sending the follow-ups. It&rsquo;s designed around how your business runs, uses AI where it actually helps, and we keep it running after launch.</p>
+<main>
+  <section id="intro">
+    <div class="wrap intro">
+      <div>
+        <h1>Custom software<br> that takes care of<br> <em>repetitive work.</em></h1>
+        <p>We build and run software that reads documents, updates records, and follows up with customers. Your team sets the rules.</p>
         <div class="actions">
-          <span class="ticks" aria-hidden="true">|&middot;</span>
-          <a class="btn btn-primary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1BsZFPQtZ1KyxTqXxMqfq23Ot45t5nYzURJD05WegzdyhnSSpEqZoWFcHmvjwesI8s2moPnXZu" target="_blank" rel="noopener">Book a 15-minute call <span class="arrow" aria-hidden="true">&rarr;</span></a>
-          <a class="btn btn-ghost" href="#work">See what we&rsquo;ve built</a>
-          <span class="ticks" aria-hidden="true">&middot;|</span>
+          <a class="button" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1BsZFPQtZ1KyxTqXxMqfq23Ot45t5nYzURJD05WegzdyhnSSpEqZoWFcHmvjwesI8s2moPnXZu" target="_blank" rel="noopener">Book a 15-minute call <svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="link" href="#work">Explore our work <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
+      </div>
+      <div class="art" aria-hidden="true" hidden>
+        <canvas id="sculpture" width="720" height="720"></canvas>
       </div>
     </div>
   </section>
 
-  <section id="services">
+  <section class="wrap" id="services">
+    <h2>What we build</h2>
+    <div class="services">
+      <article>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M31 16A12 12 0 0 0 10 11l-4 5m0-9v9h9m-6 8a12 12 0 0 0 21 5l4-5m0 9v-9h-9"/></svg>
+        <h3>Tools for repetitive tasks</h3>
+        <p>Show us how your team handles a referral or prepares a quote. We build software to repeat those steps and flag exceptions for review.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="20" height="20" rx="5"/><rect x="16" y="16" width="20" height="20" rx="5"/></svg>
+        <h3>Connections between apps</h3>
+        <p>When a customer emails a form, our software can read it, update the customer’s file, and tell the right person what changed.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="6" width="34" height="28" rx="4"/><path d="M3 15h34M15 15v19"/></svg>
+        <h3>Software to run your firm</h3>
+        <p>We can build one place to manage clients, track jobs, and send invoices. Your team sees what’s due and who’s responsible.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="work">
     <div class="wrap">
-      <div class="section-head reveal">
-        <h2>Three ways we take work <em>off your plate</em></h2>
-      </div>
-      <div class="services reveal stagger">
-        <div class="service">
-          <svg class="viz" viewBox="0 0 280 120" aria-hidden="true">
-            <text x="28" y="22" text-anchor="middle">IN</text><text x="103" y="22" text-anchor="middle">READ</text><text x="178" y="22" text-anchor="middle">DECIDE</text><text x="253" y="22" text-anchor="middle">DONE</text>
-            <path class="wire" d="M28 46 H253"/><path class="wire d" d="M178 54 V92 H243"/>
-            <circle class="node" cx="28" cy="46" r="8"/><circle class="node" cx="103" cy="46" r="8"/><circle class="node" cx="178" cy="46" r="8"/><circle class="node b" cx="253" cy="46" r="8"/>
-            <circle class="node a" cx="253" cy="92" r="10"/><circle class="filla" cx="253" cy="89" r="2.6"/><path class="filla" d="M248 97.5a5 4 0 0 1 10 0z"/>
-            <text x="253" y="117" text-anchor="middle">PERSON</text>
-            <circle class="fillb" r="3.5"><animateMotion dur="3s" repeatCount="indefinite" path="M28 46 H253"/></circle>
-            <circle class="fillb" r="3.5" opacity="0"><set attributeName="opacity" to="1" begin="1.5s"/><animateMotion dur="3s" begin="1.5s" repeatCount="indefinite" path="M28 46 H253"/></circle>
-            <circle class="filla" r="3.5" opacity="0"><animateMotion dur="9s" begin="2.2s" repeatCount="indefinite" path="M28 46 H178 V92 H243" keyPoints="0;1;1" keyTimes="0;.42;1" calcMode="linear"/><animate attributeName="opacity" dur="9s" begin="2.2s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;.42;.5;1"/></circle>
-          </svg>
-          <p class="label">Automations</p>
-          <h3>Work that runs itself</h3>
-          <p>The tasks your team repeats every day, handled automatically by rules you set. Anything unusual goes to a person to decide.</p>
-        </div>
-        <div class="service">
-          <svg class="viz" viewBox="0 0 280 120" aria-hidden="true">
-            <path class="wire" d="M80 27 C104 27 104 60 120 60"/><path class="wire" d="M80 93 C104 93 104 60 120 60"/><path class="wire" d="M200 27 C176 27 176 60 160 60"/><path class="wire" d="M200 93 C176 93 176 60 160 60"/>
-            <rect class="box" x="8" y="14" width="72" height="26" rx="6"/><text x="44" y="30" text-anchor="middle">PORTAL</text>
-            <rect class="box" x="8" y="80" width="72" height="26" rx="6"/><text x="44" y="96" text-anchor="middle">EMAIL</text>
-            <rect class="box" x="200" y="14" width="72" height="26" rx="6"/><text x="236" y="30" text-anchor="middle">SHEETS</text>
-            <rect class="box" x="200" y="80" width="72" height="26" rx="6"/><text x="236" y="96" text-anchor="middle">CRM</text>
-            <circle class="node b" cx="140" cy="60" r="20"/>
-            <g transform="translate(130 50) scale(.2)"><path d="M80 15 A47 47 0 0 0 15 80" fill="none" stroke="var(--ink)" stroke-width="8" stroke-linecap="round"/><line x1="88" y1="12" x2="12" y2="88" stroke="var(--accent)" stroke-width="10" stroke-linecap="round"/></g>
-            <circle class="fillb" r="3"><animateMotion dur="2.4s" repeatCount="indefinite" path="M80 27 C104 27 104 60 120 60"/></circle>
-            <circle class="fillb" r="3" opacity="0"><set attributeName="opacity" to="1" begin=".6s"/><animateMotion dur="2.4s" begin=".6s" repeatCount="indefinite" path="M160 60 C176 60 176 27 200 27"/></circle>
-            <circle class="fillb" r="3" opacity="0"><set attributeName="opacity" to="1" begin="1.2s"/><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M80 93 C104 93 104 60 120 60"/></circle>
-            <circle class="fillb" r="3" opacity="0"><set attributeName="opacity" to="1" begin="1.8s"/><animateMotion dur="2.4s" begin="1.8s" repeatCount="indefinite" path="M160 60 C176 60 176 93 200 93"/></circle>
-          </svg>
-          <p class="label">Integrations</p>
-          <h3>Every part, connected</h3>
-          <p>Whether it&rsquo;s a tool we build or an outside one worth keeping, every part of the system works together, and information moves through it without anyone retyping it. Where a tool holds you back, we replace it with one you own.</p>
-        </div>
-        <div class="service">
-          <svg class="viz" viewBox="0 0 280 120" aria-hidden="true">
-            <rect class="box" x="1" y="6" width="278" height="108" rx="8"/><path class="wire" d="M58 6 V114"/>
-            <rect class="soft" x="12" y="20" width="34" height="5" rx="2.5"/><rect class="fillb" x="12" y="34" width="28" height="5" rx="2.5"/><rect class="soft" x="12" y="48" width="30" height="5" rx="2.5"/><rect class="soft" x="12" y="62" width="24" height="5" rx="2.5"/><rect class="soft" x="12" y="76" width="32" height="5" rx="2.5"/>
-            <rect class="box" x="70" y="16" width="60" height="30" rx="4"/><rect class="soft" x="78" y="23" width="26" height="4" rx="2"/><rect class="fillb" x="78" y="33" width="38" height="6" rx="3"/>
-            <rect class="box" x="140" y="16" width="60" height="30" rx="4"/><rect class="soft" x="148" y="23" width="30" height="4" rx="2"/><rect class="fillb" x="148" y="33" width="24" height="6" rx="3"/>
-            <rect class="box" x="210" y="16" width="60" height="30" rx="4"/><rect class="soft" x="218" y="23" width="22" height="4" rx="2"/><rect class="filla" x="218" y="33" width="32" height="6" rx="3"/>
-            <rect class="bar" x="72" y="62" width="13" height="42" rx="2" style="--a:0.4;--b:0.8;animation-delay:-0.00s"/><rect class="bar" x="95" y="62" width="13" height="42" rx="2" style="--a:0.6;--b:0.9;animation-delay:-0.45s"/><rect class="bar" x="118" y="62" width="13" height="42" rx="2" style="--a:0.35;--b:0.7;animation-delay:-0.90s"/><rect class="bar" x="141" y="62" width="13" height="42" rx="2" style="--a:0.7;--b:1;animation-delay:-1.35s"/><rect class="bar" x="164" y="62" width="13" height="42" rx="2" style="--a:0.5;--b:0.75;animation-delay:-1.80s"/><rect class="bar" x="187" y="62" width="13" height="42" rx="2" style="--a:0.8;--b:0.95;animation-delay:-2.25s"/><rect class="bar" x="210" y="62" width="13" height="42" rx="2" style="--a:0.45;--b:0.85;animation-delay:-2.70s"/><rect class="bar" x="233" y="62" width="13" height="42" rx="2" style="--a:0.65;--b:1;animation-delay:-3.15s"/><rect class="bar" x="256" y="62" width="13" height="42" rx="2" style="--a:0.55;--b:0.9;animation-delay:-3.60s"/>
-          </svg>
-          <p class="label">Platforms</p>
-          <h3>One place to run it all</h3>
-          <p>Your own platform, built around how your business works: every client, job, document, and dollar in one place, with AI built in. Ours runs our whole company.</p>
+      <div class="work-head">
+        <h2>Our work</h2>
+        <div class="choices" aria-label="Client projects" role="group" hidden>
+          <button aria-controls="home-care" aria-pressed="true">Home care</button>
+          <button aria-controls="real-estate" aria-pressed="false">Real estate</button>
         </div>
       </div>
-    </div>
-  </section>
 
-  <section class="razor" aria-label="Our name">
-    <div class="wrap reveal">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M80 15 A47 47 0 0 0 15 80" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><line x1="88" y1="12" x2="12" y2="88" stroke="var(--accent)" stroke-width="9" stroke-linecap="round"/></svg>
-      <blockquote>
-        <q>Entities should not be multiplied beyond necessity.</q>
-        <cite>Occam&rsquo;s razor, after William of Ockham. We build the same way: no more moving parts than the problem demands.</cite>
-      </blockquote>
-    </div>
-  </section>
-
-  <section id="work" class="work">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>Our work, starting with <em>the platform we run on</em></h2>
-      </div>
-
-      <article class="feature reveal">
-        <div class="feature-info">
-          <div class="case-meta"><span class="tag live">In daily use</span><p class="eyebrow">Our own platform</p></div>
-          <h3>Occam HQ runs our entire company</h3>
-          <p>Clients, projects, meetings, email, documents, invoices, expenses, and the bank feed, in one system we designed and built ourselves. Meeting notes file themselves under the right client, invoices go out and get matched to payments, and an AI assistant works across all of it, checking with us before anything leaves the building.</p>
-          <p>Almost every business that serves clients needs this same foundation. We built it on ourselves first.</p>
-          <a class="more" href="/work/occam-hq/">Take the tour <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      <article id="home-care" class="project">
+        <div class="story">
+          <span class="industry"><span class="status live">Live</span> Home care agency</span>
+          <h3>Accepting referrals in seconds</h3>
+          <p>Open cases often go to the first agency that accepts. Staff were losing cases while they checked the details.</p>
+          <p>We built a tool that checks for referrals every five seconds. It accepts cases that fit the agency’s rules and assigns each to the right office.</p>
+          <a class="link" href="/work/home-care/">Read case study <svg class="right" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
-        <div class="feature-shot">
-          <a class="shot" href="/work/occam-hq/" aria-label="Take the tour of Occam HQ">
-            <div class="shot-frame">
-              <div class="shot-bar"><i></i><i></i><i></i><span>hq.occam-ai.com</span></div>
-              <picture>
-                <source srcset="/img/hq/dashboard-dark.webp" media="(prefers-color-scheme: dark)">
-                <img src="/img/hq/dashboard-light.webp" width="1440" height="900" alt="The Occam HQ dashboard, on demo data" loading="lazy" decoding="async">
-              </picture>
+        <div class="example">
+          <div class="demo">
+            <div class="demo-title"><span>Referral review</span><span class="demo-label">Example</span></div>
+            <div aria-live="polite" aria-atomic="true">
+              <div class="sample">
+                <div class="demo-heading">Case #20418</div>
+                <div class="row"><span>Location</span><strong>Bronx, NY</strong></div>
+                <div class="row"><span>Language</span><strong>Spanish</strong></div>
+                <div class="row"><span>Contract</span><strong>Medicaid MLTC</strong></div>
+                <div class="result"><b>Accepted</b><span>Bronx office</span></div>
+              </div>
+              <div class="sample declined" hidden>
+                <div class="demo-heading">Case #20417</div>
+                <div class="row"><span>Location</span><strong>Staten Island, NY</strong></div>
+                <div class="row"><span>Service area</span><strong>Bronx, Brooklyn</strong></div>
+                <div class="row"><span>Location match</span><strong>No</strong></div>
+                <div class="result"><b>Declined</b><span>Outside service area</span></div>
+              </div>
             </div>
-          </a>
+            <button class="try" hidden><span>See another referral</span><span hidden>Back to first referral</span> <svg class="right" aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
         </div>
       </article>
 
-      <div class="projects reveal stagger">
-        <a class="proj" href="/work/home-care/">
-          <div class="proj-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span class="tag live">Live</span></div>
-          <p class="eyebrow">Home care agency</p>
-          <h3>Case acceptance in seconds</h3>
-          <p>Open cases on a referral portal go to whichever agency accepts first. Ours reads each one and accepts or declines it by the agency&rsquo;s rules, seconds after it&rsquo;s posted.</p>
-          <span class="more">Read the case <span class="arrow" aria-hidden="true">&rarr;</span></span>
-        </a>
-        <a class="proj" href="/work/accounting/">
-          <div class="proj-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg><span class="tag">Prototype</span></div>
-          <p class="eyebrow">Accounting firm</p>
-          <h3>Documents in, a draft return out</h3>
-          <p>Reads each client&rsquo;s tax documents and bank statements, drafts the return, and flags what doesn&rsquo;t tie out, with every number traced to its page.</p>
-          <span class="more">Read the case <span class="arrow" aria-hidden="true">&rarr;</span></span>
-        </a>
-        <a class="proj" href="/work/real-estate/">
-          <div class="proj-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5l8-2v18M12 8l8 2v11M2 21h20M7.5 8h1M7.5 12h1M7.5 16h1M15.5 13h1M15.5 17h1"/></svg><span class="tag">Launching</span></div>
-          <p class="eyebrow">Real estate brokerage</p>
-          <h3>Every deal, to the buyers it fits</h3>
-          <p>Matches each new deal against 1,200 investors&rsquo; criteria, writes each a personal email for the broker to approve, and follows up until they answer.</p>
-          <span class="more">Read the case <span class="arrow" aria-hidden="true">&rarr;</span></span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section id="process" class="alt">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>From a short call to a <em>running system</em></h2>
-      </div>
-      <ol class="steps reveal stagger">
-        <li><span class="when">Step 1</span><h3>A 15-minute call</h3><p>Tell us where your team&rsquo;s time goes. We&rsquo;ll tell you plainly whether a system can take that work over, and what it would take.</p></li>
-        <li><span class="when">Step 2</span><h3>We build it for you</h3><p>We design it around how your business works, keeping the tools that serve you and replacing the ones that don&rsquo;t. No templates, and no parts the problem doesn&rsquo;t need. It runs in accounts you own.</p></li>
-        <li><span class="when">Step 3</span><h3>We run and refine it</h3><p>After launch we keep it running, watch the results, and adjust it as your business changes. Every action it takes is logged, and you can switch it off at any time.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section id="about" aria-labelledby="about-h">
-    <div class="wrap about">
-      <div class="about-story reveal">
-        <div class="head">
-          <h2 id="about-h">Two founders, <em>on every project</em></h2>
-        </div>
+      <article id="real-estate" class="project">
         <div class="story">
-          <p>AI can now do a lot of the work that fills a small business&rsquo;s day. But most owners are too busy running the business to work out where it fits, and hiring engineers to build it is out of reach.</p>
-          <p>We started Occam AI to close that gap. Both of us get to know your business first: how the work moves, where the time goes, and what a system could take over. Then Mayer leads the build, and Joseph makes sure it stays true to what you need. You work directly with the two of us, before launch and after.</p>
-          <p>The name comes from Occam&rsquo;s razor: the simplest solution is usually the best one. Simple systems are cheaper to build, easier to trust, and less likely to break, so that is what we build.</p>
+          <span class="industry"><span class="status">Launching</span> Real estate brokerage</span>
+          <h3>Finding buyers for each property</h3>
+          <p>The broker had more than 1,200 buyers on file. Staff picked names from memory and wrote emails one at a time.</p>
+          <p>Our software compares each property with what buyers want. It drafts personal emails for the broker to approve and stops following up when someone replies.</p>
+          <a class="link" href="/work/real-estate/">Read case study <svg class="right" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
-      </div>
-      <div class="team reveal stagger">
-        <article class="person">
-          <div class="initials"><span aria-hidden="true">JF</span><img src="https://hq.occam-ai.com/api/team/joseph.jpg" alt="Joseph Faraday" width="56" height="56" loading="lazy" decoding="async" onerror="this.remove()"></div>
-          <div class="person-body">
-            <h3>Joseph Faraday</h3>
-            <p class="role">Co-Founder &amp; CEO</p>
-            <p>Joseph is a law student at Georgetown University Law Center and will join a top-ten law firm after graduation. Before law school he worked as a paralegal and at Sapia AI, which uses AI to run hiring. Both jobs showed him how much time skilled people lose to repetitive work. At Occam he works directly with every client: he learns how the business runs and where the time goes, turns that into a clear plan for the system, and makes sure the finished system solves the problem it was built for.</p>
-            <dl class="contact-lines">
-              <div><dt>Email</dt><dd><a href="mailto:joseph@occam-ai.com">joseph@occam-ai.com</a></dd></div>
-            </dl>
+        <div class="example">
+          <div class="demo">
+            <div class="demo-title"><span>Buyer outreach</span><span class="demo-label">Example</span></div>
+            <div aria-live="polite" aria-atomic="true">
+              <div class="sample">
+                <div class="demo-heading">18 units in Astoria</div>
+                <div class="row"><span>Harbor Equity</span><strong>96</strong></div>
+                <div class="row"><span>D. Feldman</span><strong>91</strong></div>
+                <div class="row"><span>Brookside Group</span><strong>84</strong></div>
+                <div class="result"><b>46 matches</b><span>Awaiting approval</span></div>
+              </div>
+              <div class="sample email-draft" hidden>
+                <div class="demo-heading">Draft for approval</div>
+                <div class="row"><span>To</span><strong>Tom Reyes · Harbor Equity</strong></div>
+                <div class="row"><span>Subject</span><strong>18 units in Astoria</strong></div>
+                <p>Tom, you asked about apartment buildings in Queens under $10M. This one has 18 units in Astoria. The asking price is $6.4M.</p>
+                <p>Would you like the rent roll?</p>
+              </div>
+            </div>
+            <button class="try" hidden><span>View draft email</span><span hidden>Back to matches</span> <svg class="right" aria-hidden="true"><use href="#arrow"/></svg></button>
           </div>
-        </article>
-        <article class="person">
-          <div class="initials"><span aria-hidden="true">MA</span><img src="https://hq.occam-ai.com/api/team/mayer.jpg" alt="Mayer Adelman" width="56" height="56" loading="lazy" decoding="async" onerror="this.remove()"></div>
-          <div class="person-body">
-            <h3>Mayer Adelman</h3>
-            <p class="role">Co-Founder &amp; CTO</p>
-            <p>Mayer is a computer scientist who has worked at Amazon and at Nomura, Japan&rsquo;s largest investment bank, where he helped drive the firm&rsquo;s push into AI. While still in college, he built a sports betting company single-handedly: its software finds bets where the odds favor the bettor, and it has done more than $1 million in revenue. At Occam he leads the technical side of every project, from the first design to the running system: what it connects to, how it follows the rules a business sets, and where a person steps in. He builds systems that are simple, reliable, and easy for your team to understand and control.</p>
-            <dl class="contact-lines">
-              <div><dt>Email</dt><dd><a href="mailto:mayer@occam-ai.com">mayer@occam-ai.com</a></dd></div>
-            </dl>
-          </div>
-        </article>
-      </div>
+        </div>
+      </article>
     </div>
   </section>
 
-  <section id="contact" class="closing">
-    <div class="wrap">
-      <div class="cta reveal">
-        <h2>Where does your team&rsquo;s time <em>go?</em></h2>
-        <p>A free 15-minute call, with no commitment. You&rsquo;ll talk to Joseph directly.</p>
-        <a class="btn btn-primary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1BsZFPQtZ1KyxTqXxMqfq23Ot45t5nYzURJD05WegzdyhnSSpEqZoWFcHmvjwesI8s2moPnXZu" target="_blank" rel="noopener">Pick a time <span class="arrow" aria-hidden="true">&rarr;</span></a>
-        <div class="email-list">
-          <div class="email-row">
-            <a class="email" href="mailto:joseph@occam-ai.com">joseph@occam-ai.com</a>
-            <button class="copy" type="button" data-copy="joseph@occam-ai.com" aria-label="Copy Joseph's email">Copy</button>
-          </div>
-          <div class="email-row">
-            <a class="email" href="mailto:mayer@occam-ai.com">mayer@occam-ai.com</a>
-            <button class="copy" type="button" data-copy="mayer@occam-ai.com" aria-label="Copy Mayer's email">Copy</button>
-          </div>
-        </div>
-      </div>
+  <section id="process" class="wrap split">
+    <h2>How we work</h2>
+    <ol>
+      <li>
+        <h3>Show us one task</h3>
+        <p>On a free 15-minute call, walk Joseph through something your team does often. He’ll tell you whether software could handle it and what it would take.</p>
+      </li>
+      <li>
+        <h3>You set the rules</h3>
+        <p>We can use AI to read a document or draft a reply. You decide what runs automatically and what needs approval.</p>
+      </li>
+      <li>
+        <h3>We keep it running</h3>
+        <p>We monitor the software and update it as your business changes. It runs in accounts you own. You can review every action and switch it off anytime.</p>
+      </li>
+    </ol>
+  </section>
 
-      <footer>
-        <div class="foot-cols">
-          <div>
-            <h4>Site</h4>
-            <ul>
-              <li><a href="#services">Services</a></li>
-              <li><a href="#work">Work</a></li>
-              <li><a href="#process">How we work</a></li>
-              <li><a href="#about">About</a></li>
-            </ul>
-          </div>
-          <div>
-            <h4>Joseph Faraday</h4>
-            <ul>
-              <li><a href="mailto:joseph@occam-ai.com">joseph@occam-ai.com</a></li>
-            </ul>
-          </div>
-          <div>
-            <h4>Mayer Adelman</h4>
-            <ul>
-              <li><a href="mailto:mayer@occam-ai.com">mayer@occam-ai.com</a></li>
-            </ul>
-          </div>
-          <div>
-            <h4>Company</h4>
-            <ul>
-              <li>Occam AI LLC</li>
-              <li>New York</li>
-              <li>occam-ai.com</li>
-            </ul>
-          </div>
+  <section id="about" class="wrap split">
+    <div>
+      <h2>About us</h2>
+      <p>We’re the two founders of Occam AI in New York. You work directly with both of us while we build your software and after it goes live.</p>
+    </div>
+    <div>
+      <article>
+        <div class="portrait"><span aria-hidden="true">JF</span><img src="https://hq.occam-ai.com/api/team/joseph.jpg" alt="Joseph Faraday" width="88" height="88" loading="lazy" onerror="this.remove()"></div>
+        <div>
+          <h3>Joseph Faraday</h3>
+          <p>Joseph learns how your team works and checks that the software fits. He worked as a paralegal and at Sapia AI before studying law at Georgetown.</p>
+          <div class="email"><a href="mailto:joseph@occam-ai.com">joseph@occam-ai.com</a><button class="copy" type="button" data-copy="joseph@occam-ai.com" aria-live="polite">Copy</button></div>
         </div>
-        <div class="bigmark" aria-hidden="true">
-          <svg viewBox="0 0 100 100"><path d="M80 15 A47 47 0 0 0 15 80" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><line x1="88" y1="12" x2="12" y2="88" stroke="#2f6df0" stroke-width="9" stroke-linecap="round"/></svg>
-          <span class="o">Occam</span><span class="a">AI</span>
+      </article>
+      <article>
+        <div class="portrait"><span aria-hidden="true">MA</span><img src="https://hq.occam-ai.com/api/team/mayer.jpg" alt="Mayer Adelman" width="88" height="88" loading="lazy" onerror="this.remove()"></div>
+        <div>
+          <h3>Mayer Adelman</h3>
+          <p>Mayer leads the engineering work and looks after your software once it’s running. He’s a computer scientist who worked at Amazon and Nomura.</p>
+          <div class="email"><a href="mailto:mayer@occam-ai.com">mayer@occam-ai.com</a><button class="copy" type="button" data-copy="mayer@occam-ai.com" aria-live="polite">Copy</button></div>
         </div>
-        <div class="legal">
-          <span>&copy; <span id="year">2026</span> Occam AI LLC</span>
-          <span>Building powerful systems that are beautifully simple.</span>
-        </div>
-      </footer>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>What would you like to <em>stop doing by hand?</em></h2>
+      <p>Tell Joseph about it on a free 15-minute call.</p>
+      <a class="button" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1BsZFPQtZ1KyxTqXxMqfq23Ot45t5nYzURJD05WegzdyhnSSpEqZoWFcHmvjwesI8s2moPnXZu" target="_blank" rel="noopener">Pick a time <svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
   </section>
 </main>
 
-<script src="/site.js"></script>
+<footer class="wrap">
+  <span>© <span id="year">2026</span> Occam AI LLC</span>
+  <span>New York</span>
+  <a class="link" href="#top">Back to top <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+</footer>
 </body>
 </html>
